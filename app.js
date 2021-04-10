@@ -97,10 +97,10 @@ app.get("/createShip", (req, res) => {
     let items = urlRequest.query.items;
 
     let connection = mysql.createConnection({
-        host: 'localhost',
-        user: 'root',
-        password: 'root',
-        database: 'dearpainter',
+        host: 'sql11.freemysqlhosting.net',
+        user: 'sql11404752',
+        password: '8X7Nf3pjaN',
+        database: 'sql11404752',
     });
 
     connection.connect();
@@ -146,10 +146,10 @@ app.get("/cart", (req, res) => {
     let where = "";
 
     let connection = mysql.createConnection({
-        host: 'localhost',
-        user: 'root',
-        password: 'root',
-        database: 'dearpainter',
+        host: 'sql11.freemysqlhosting.net',
+        user: 'sql11404752',
+        password: '8X7Nf3pjaN',
+        database: 'sql11404752',
     });
 
     connection.connect();
@@ -246,11 +246,11 @@ app.get("/item", (req, res) => {
 app.get("/lk", (req, res) => {
     if (req.session.username) {
         let connection = mysql.createConnection({
-            host: 'localhost',
-            user: 'root',
-            password: 'root',
-            database: 'dearpainter',
-        });
+        host: 'sql11.freemysqlhosting.net',
+        user: 'sql11404752',
+        password: '8X7Nf3pjaN',
+        database: 'sql11404752',
+    });
 
         connection.connect();
 
@@ -332,10 +332,10 @@ app.get('/catalog', (req, res) => {
         where += `sizesY < 99999999`;
 
     let connection = mysql.createConnection({
-        host: 'localhost',
-        user: 'root',
-        password: 'root',
-        database: 'dearpainter',
+        host: 'sql11.freemysqlhosting.net',
+        user: 'sql11404752',
+        password: '8X7Nf3pjaN',
+        database: 'sql11404752',
     });
 
     connection.connect();
@@ -412,10 +412,10 @@ app.get("/createPayment", (req, res) => {
     signature = shasum.digest("hex");
 
     let connection = mysql.createConnection({
-        host: 'localhost',
-        user: 'root',
-        password: 'root',
-        database: 'dearpainter',
+        host: 'sql11.freemysqlhosting.net',
+        user: 'sql11404752',
+        password: '8X7Nf3pjaN',
+        database: 'sql11404752',
     });
 
     res.redirect(`https://unitpay.money/pay/407729-ae051?sum=${sum}&account=${accountId}&desc=${desc}&currency=UAH&signature=${signature}`)
@@ -429,10 +429,10 @@ app.post('/loginController', urlencodedParser, (req, res) => {
     password = shasum.digest('hex');
 
     let connection = mysql.createConnection({
-        host: 'localhost',
-        user: 'root',
-        password: 'root',
-        database: 'dearpainter',
+        host: 'sql11.freemysqlhosting.net',
+        user: 'sql11404752',
+        password: '8X7Nf3pjaN',
+        database: 'sql11404752',
     });
 
     connection.connect()
@@ -460,10 +460,10 @@ app.post('/loginController', urlencodedParser, (req, res) => {
 
 function register(name, surname, username, password, email) {
     let connection = mysql.createConnection({
-        host: 'localhost',
-        user: 'root',
-        password: 'root',
-        database: 'dearpainter',
+        host: 'sql11.freemysqlhosting.net',
+        user: 'sql11404752',
+        password: '8X7Nf3pjaN',
+        database: 'sql11404752',
     });
 
     connection.connect();
@@ -488,10 +488,10 @@ app.post('/registerController', urlencodedParser, (req, res) => {
     password = shasum.digest('hex');
 
     let connection = mysql.createConnection({
-        host: 'localhost',
-        user: 'root',
-        password: 'root',
-        database: 'dearpainter',
+        host: 'sql11.freemysqlhosting.net',
+        user: 'sql11404752',
+        password: '8X7Nf3pjaN',
+        database: 'sql11404752',
     });
 
     connection.connect();
@@ -522,10 +522,10 @@ app.post("/AddPictureController", urlencodedParser, (req, res) => {
     let descr = req.body.descr;
 
     let connection = mysql.createConnection({
-        host: 'localhost',
-        user: 'root',
-        password: 'root',
-        database: 'dearpainter',
+        host: 'sql11.freemysqlhosting.net',
+        user: 'sql11404752',
+        password: '8X7Nf3pjaN',
+        database: 'sql11404752',
     });
 
     connection.connect();
@@ -544,10 +544,10 @@ app.post("/DeletePictureController", urlencodedParser, (req, res) => {
     let id = req.body.id;
 
     let connection = mysql.createConnection({
-        host: 'localhost',
-        user: 'root',
-        password: 'root',
-        database: 'dearpainter',
+        host: 'sql11.freemysqlhosting.net',
+        user: 'sql11404752',
+        password: '8X7Nf3pjaN',
+        database: 'sql11404752',
     });
 
     connection.connect();
