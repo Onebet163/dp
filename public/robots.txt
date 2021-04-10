@@ -1,0 +1,6 @@
+User-agent: *
+Host: dearpainter.com.ua
+Disallow: /admin/
+Disallow: /error/
+
+Sitemap: http://dearpainter.com.ua/sitemap.xml

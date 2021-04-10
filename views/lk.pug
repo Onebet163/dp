@@ -1,0 +1,61 @@
+html
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0")
+        meta(http-equiv="X-UA-Compatible" content="ie=edge")
+        title Dear Painter | Картины по номерам | Личный кабинет
+        link(rel="shortcut icon" href="/images/favicon.jpg" type="image/jpeg")
+        link(rel="stylesheet" href="stylesheets/lk.css")
+        link(rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css")
+    body
+        header.header#main
+            nav.header__menu
+                a(href="/").menu__logo.animate__animated.animate__fadeInLeft Dear Painter
+                ul.menu__list.animate__animated.animate__fadeInRight
+                    li.list__item
+                        a(href="/catalog").item__link Каталог
+                    li.list__item
+                        a(href="/#about").item__link О нас
+                    li.list__item
+                        a(href=data.link).item__link= data.username
+                    li.list__item#cart
+                        a(href="#").item__link Корзина
+                .burger#brg
+                    .burger__item.biup
+                    .burger__item.bicn
+                    .burger__item.bidn
+        .mob-menu#mob
+            ul.mob-menu__list
+                li.mob-menu-list__item
+                    a(href="/catalog").item__link Каталог
+                li.mob-menu-list__item
+                    a(href="/#about").item__link О нас
+                li.mob-menu-list__item
+                    a(href=data.link).item__link= data.username
+                li.mob-menu-list__item#cart2
+                    a(href="#").item__link Корзина
+        main.main
+            h1.heading Личный кабинет
+            .info
+                .info__text
+                    span.text__name#name= profile_name
+                    p.text__descr= profile_descr
+                    h3.text__head Детальная информация
+                    span.text__email= "Имя: " + profile_namee
+                    span.text__email= "Фамилия: " + profile_surname
+                    span.text__email= "Почта: " + profile_email
+            h2.heading-two Заказы
+            .products
+                for item in ships
+                    .products__item
+                        .item__text
+                            p.item__name= "DP#" + item.id
+                            span.item__review= item.item_reviews
+                            button.text__button Подробнее
+                        .item__ship
+                            p.ship__status= item.ship_status
+                            span.ship__out= item.ship_out
+                            span -------------
+                            span.ship__in= item.ship_in
+        script(src="/javascripts/lk.js")
+        script(src="/javascripts/header.js")

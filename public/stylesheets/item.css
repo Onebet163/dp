@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*, *:after, *:before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #14171C;
+    overflow-x: hidden;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header {
+    padding-top: 70px;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+
+.header__menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu__list {
+    display: flex;
+}
+
+.list__item {
+    padding: 0 50px;
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 100%;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.item__link {
+    color: #FFFFFD;
+}
+
+.list__item:hover {
+    transform: scale(1.2);
+}
+
+.menu__logo {
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0.1em;
+    color: #FFFFFD;
+}
+
+.main {
+    padding: 100px 150px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.main__image {
+    border-radius: 25px;
+}
+
+.main__text {
+    width: 40vw;
+}
+
+.main__text * {
+    display: block;
+    margin-left: 50px;
+    font-family: Montserrat, sans-serif;
+    white-space: normal;
+}
+
+.text__name {
+    color: #E1C15A;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.text__type, .text__descr, .text__sizes {
+    padding: 10px 0;
+    color: #FFFFFF;
+    opacity: 0.5;
+}
+
+.text__stock {
+    padding: 10px 0;
+    font-weight: 500;
+}
+
+.text__price {
+    padding: 10px 0;
+    color: #FFFFFF;
+}
+
+.text__btn {
+    background: linear-gradient(90deg, #5DA6FB 0%, #7E3AF1 100%);
+    border-radius: 10px;
+    padding: 20px 25px;
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    text-align: center;
+    color: #FFFFFF;
+    display: block;
+    opacity: 30%;
+    transition: 0.5s;
+    border: 0;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.text__btn:hover{
+    opacity: 1;
+}
+
+.burger__item {
+    width: 50px;
+    height: 8px;
+    background-color: #fff;
+}
+
+.biup {
+    margin-bottom: 12px;
+}
+
+.bidn {
+    margin-top: 12px;
+}
+
+.burger {
+    display: none;
+}
+
+.mob-menu {
+    display: none;
+}
+
+.mob-menu--active {
+    display: block;
+}
+
+.mob-menu__list {
+    margin-top: 50px;
+}
+
+.mob-menu-list__item {
+    width: 100vw;
+    text-align: center;
+    margin: 10px 0;
+    font-family: Montserrat, sans-serif;
+    font-size: 24px;
+}
+
+@media screen and (max-width: 1650px) {
+    .header {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+
+    .main {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+}
+
+@media screen and (max-width: 1450px) {
+    .header {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+
+    .main {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+    .menu__list {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 1370px) {
+    .main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main__text {
+        width: 100%;
+    }
+
+    .main__text * {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .main__image {
+        margin-bottom: 50px;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .main__image {
+        width: 300px;
+        height: 300px;
+    }
+}

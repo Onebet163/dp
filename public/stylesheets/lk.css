@@ -1,0 +1,291 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*, *:after, *:before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #14171C;
+    overflow-x: hidden;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header {
+    padding-top: 70px;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+
+.header__menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu__list {
+    display: flex;
+}
+
+.list__item {
+    padding: 0 50px;
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 100%;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.item__link {
+    color: #FFFFFD;
+}
+
+.list__item:hover {
+    transform: scale(1.2);
+}
+
+.menu__logo {
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0.1em;
+    color: #FFFFFD;
+}
+
+.main {
+    padding: 0 150px;
+}
+
+.heading, .heading-two {
+    font-family: Montserrat, sans-serif;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 100%;
+    color: #FFFFFD;
+    padding: 50px 0;
+}
+
+.text__head {
+    font-family: Montserrat, sans-serif;
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 100%;
+    color: #FFFFFF;
+    padding: 50px 0;
+}
+
+.info {
+    display: flex;
+}
+
+.text__name {
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 100%;
+    color: #FFFFFF;
+    padding-left: 50px;
+}
+
+.text__descr, .text__email {
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    padding-left: 50px;
+    padding-top: 25px;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+
+.info__img {
+    border-radius: 25px;
+}
+
+.products__item {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #353942;
+    padding: 35px;
+    margin-bottom: 50px;
+    border-radius: 20px;
+}
+
+.item__text *, .item__ship *{
+    display: block
+}
+
+.item__ship * {
+    text-align: right;
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.item__name {
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    color: #FFFFFF;
+}
+
+.item__review {
+    padding: 10px 0;
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.text__button {
+    background: linear-gradient(90deg, #5DA6FB 0%, #7E3AF1 100%);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-sizing: border-box;
+    border-radius: 5px;
+    width: 250px;
+    margin-top: 15px;
+    padding: 10px 45px;
+    font-size: 18px;
+    text-align: center;
+    color: #FFFFFF;
+    font-family: Montserrat, sans-serif;
+    cursor: pointer;
+}
+
+.ship__status {
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    text-align: center;
+}
+
+.ship__out {
+    margin-top: 15px;
+}
+
+.text__email {
+    display: block;
+}
+
+.burger__item {
+    width: 50px;
+    height: 8px;
+    background-color: #fff;
+}
+
+.biup {
+    margin-bottom: 12px;
+}
+
+.bidn {
+    margin-top: 12px;
+}
+
+.burger {
+    display: none;
+}
+
+.mob-menu {
+    display: none;
+}
+
+.mob-menu--active {
+    display: block;
+}
+
+.mob-menu__list {
+    margin-top: 50px;
+}
+
+.mob-menu-list__item {
+    width: 100vw;
+    text-align: center;
+    margin: 10px 0;
+    font-family: Montserrat, sans-serif;
+    font-size: 24px;
+}
+
+@media screen and (max-width: 1650px) {
+    .header {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+
+    .main {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+}
+
+@media screen and (max-width: 1450px) {
+    .header {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+
+    .main {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+    .menu__list {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 540px){
+    .products__item {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .item__ship {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .item__ship * {
+        width: 100%;
+    }
+    
+    .item__ship span {
+        text-align: center;
+    }
+
+    .item__text {
+        width: 100%;
+    }
+
+    .text__button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,49 @@
+html
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0")
+        meta(http-equiv="X-UA-Compatible" content="ie=edge")
+        title Dear Painter | Картины по номерам | Изменить заказ
+        link(rel="shortcut icon" href="/images/favicon.jpg" type="image/jpeg")
+        link(rel="stylesheet" href="stylesheets/edit.css")
+        link(rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css")
+    body
+        header.header#main
+            nav.header__menu
+                a(href="/").menu__logo.animate__animated.animate__fadeInLeft Dear Painter
+                ul.menu__list.animate__animated.animate__fadeInRight
+                    li.list__item
+                        a(href="/catalog").item__link Каталог
+                    li.list__item
+                        a(href="/#about").item__link О нас
+                    li.list__item
+                        a(href=data.link).item__link= data.username
+                .burger#brg
+                    .burger__item.biup
+                    .burger__item.bicn
+                    .burger__item.bidn
+        .mob-menu#mob
+            ul.mob-menu__list
+                li.mob-menu-list__item
+                    a(href="/catalog").item__link Каталог
+                li.mob-menu-list__item
+                    a(href="/#about").item__link О нас
+                li.mob-menu-list__item
+                    a(href=data.link).item__link= data.username
+        h1.form__head Оформление заказа
+        form.form
+            input(type="text" placeholder="Имя" required)#name.form__input
+            input(type="text" placeholder="Фамилия" required)#surname.form__input
+            input(type="text" placeholder="Отчество" required)#lastname.form__input
+            input(type="text" placeholder="Номер телефона" required)#number.form__input
+            input(type="text" placeholder="Номер отделения Новой пошты" required)#address.form__input
+            input(type="text" placeholder="Город" required)#zip.form__input
+            input(type="hidden" value=sum)#sum
+            input(type="hidden" value="" + items)#items
+            label(for="card").form__label Карта
+            input(type="radio" value="card" name="type" id="card").form__radio
+            label(for="nal").form__label Наложенный платеж
+            input(type="radio" value="nal" name="type" id="nal").form__radio
+            input(type="submit" value="Оплатить")#pay.form__submit
+        script(src="javascripts/pay.js")
+        script(src="javascripts/header.js")

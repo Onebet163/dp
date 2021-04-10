@@ -1,0 +1,44 @@
+html
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0")
+        meta(http-equiv="X-UA-Compatible" content="ie=edge")
+        meta(name="keywords" content="картины по номерам, картины по номерам купить, картины по номерам на холсте, dearpainter, dear painter, дир пейнтер, деар пейнтер, регистрация аккаунта")
+        meta(name="description" content="Dear Painter - молодой магазин продажи картин по номерам в Украине")
+        title Dear Painter | Картины по номерам | Регистрация Аккаунта
+        link(rel="shortcut icon" href="/images/favicon.jpg" type="image/jpeg")
+        link(rel="stylesheet" href="stylesheets/register.css")
+        link(rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css")
+    body
+        header.header#main
+            nav.header__menu
+                a(href="/").menu__logo.animate__animated.animate__fadeInLeft Dear Painter
+                ul.menu__list.animate__animated.animate__fadeInRight
+                    li.list__item
+                        a(href="/catalog").item__link Каталог
+                    li.list__item
+                        a(href="#").item__link#toabout О нас
+                    li.list__item
+                        a(href="/login").item__link Войти
+                .burger#brg
+                    .burger__item.biup
+                    .burger__item.bicn
+                    .burger__item.bidn
+        .mob-menu#mob
+            ul.mob-menu__list
+                li.mob-menu-list__item
+                    a(href="/catalog").item__link Каталог
+                li.mob-menu-list__item
+                    a(href="/#about").item__link О нас
+                li.mob-menu-list__item
+                    a(href="/login").item__link Войти
+        form(action="/registerController" method="POST").form.animate__animated.animate__fadeInUp
+            h1.form__head Регистрация
+            input(type="text" name="name" placeholder="Имя" required).form__input
+            input(type="text" name="surname" placeholder="Фамилия" required).form__input
+            input(type="text" name="username" placeholder="Имя пользователя" required).form__input
+            input(type="email" name="email" placeholder="E-Mail" required).form__input
+            input(type="password" name="password" placeholder="Пароль" required).form__input
+            a(href="/login").form__sub Уже есть аккаунт?
+            input(type="submit" value="Войти").form__submit
+        script(src="javascripts/header.js")

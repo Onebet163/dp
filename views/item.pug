@@ -1,0 +1,49 @@
+html
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0")
+        meta(http-equiv="X-UA-Compatible" content="ie=edge")
+        title= "Dear Painter | Картины по номерам | " + name
+        link(rel="shortcut icon" href="/images/favicon.jpg" type="image/jpeg")
+        link(rel="stylesheet" href="stylesheets/item.css")
+        link(rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css")
+    body
+        header.header#main
+            nav.header__menu
+                a(href="/").menu__logo.animate__animated.animate__fadeInLeft Dear Painter
+                ul.menu__list.animate__animated.animate__fadeInRight
+                    li.list__item
+                        a(href="/catalog").item__link Каталог
+                    li.list__item
+                        a(href="/#about").item__link О нас
+                    li.list__item
+                        a(href=data.link).item__link= data.username
+                    li.list__item#cart
+                        a(href="#").item__link Корзина
+                .burger#brg
+                    .burger__item.biup
+                    .burger__item.bicn
+                    .burger__item.bidn
+        .mob-menu#mob
+            ul.mob-menu__list
+                li.mob-menu-list__item
+                    a(href="/catalog").item__link Каталог
+                li.mob-menu-list__item
+                    a(href="/#about").item__link О нас
+                li.mob-menu-list__item
+                    a(href=data.link).item__link= data.username
+                li.mob-menu-list__item#cart2
+                    a(href="#").item__link Корзина
+        main.main
+            img(src="storage/" + image width="500" height="500").main__image
+            .main__text
+                p.text__name= name
+                span.text__type= "Тип: " + type
+                p.text__descr= "В набор входит: " + descr
+                span.text__stock#stock= stock
+                span.text__sizes= "Размеры: " + sizes + " CM"
+                p.text__price= "Цена: " + price + " UAH"
+                button.text__btn Добавить в корзину
+        script(src="javascripts/item.js")
+        script(src="javascripts/header.js")
+        script(src="javascripts/toCart.js")

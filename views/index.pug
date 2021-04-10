@@ -1,0 +1,105 @@
+html
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0")
+        meta(http-equiv="X-UA-Compatible" content="ie=edge")
+        meta(name="keywords" content="картины по номерам, картины по номерам купить, картины по номерам на холсте, dearpainter, dear painter, дир пейнтер, деар пейнтер")
+        meta(name="description" content="Dear Painter - молодой магазин продажи картин по номерам в Украине")
+        title Dear Painter | Картины по номерам
+        link(rel="shortcut icon" href="/images/favicon.jpg" type="image/jpeg")
+        link(rel="stylesheet" href="stylesheets/index.css")
+        link(rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css")
+    body#body
+        header.header#main
+            nav.header__menu
+                a(href="/").menu__logo.animate__animated.animate__fadeInLeft Dear Painter
+                ul.menu__list.animate__animated.animate__fadeInRight
+                    li.list__item
+                        a(href="/catalog").item__link Каталог
+                    li.list__item
+                        a(href="#").item__link#toabout О нас
+                    li.list__item
+                        a(href=data.link).item__link= data.username
+                .burger#brg
+                    .burger__item.biup
+                    .burger__item.bicn
+                    .burger__item.bidn
+        .mob-menu#mob
+            ul.mob-menu__list
+                li.mob-menu-list__item
+                    a(href="/catalog").item__link Каталог
+                li.mob-menu-list__item
+                    a(href="#").item__link#toabouttwo О нас
+                li.mob-menu-list__item
+                    a(href=data.link).item__link= data.username
+        main.main
+            .main__left.animate__animated.animate__fadeInLeft
+                .circle
+                    img(src="images/index/kepka.png" alt="Hat").circle__img
+                .circle(style="position: absolute; left: 120px; top: 200px")
+                    img(src="images/index/tablet.png" alt="Tablet").circle__img
+                .circle(style="position: absolute; left: 320px; top: 50px; width: 108px; height: 108px;")
+                    img(src="images/index/heart.png" alt="Heart").circle__img
+                .circle(style="position: absolute; left: 320px; top: 350px; width: 109px; height: 109px;")
+                    img(src="images/index/palette.png" alt="Palette").circle__img
+                .circle(style="position: absolute; left: 20px; top: 400px; width: 101px; height: 101px;")
+                    img(src="images/index/ear.png" alt="Ear").circle__img
+            .main__offer.animate__animated.animate__fadeInUp
+                h1.offer__logo Dear Painter
+                h2.offer__descr рисуй легко
+                a(href="/catalog").offer__btn Перейти к каталогу
+            .main__right.animate__animated.animate__fadeInRight
+                .circle(style="position: absolute; width: 108px; height: 108px; left: 0; top: 125px;")
+                    img(src="images/index/globus.png" alt="Earth").circle__img
+                .circle(style="position: absolute; left: 220px; top: 250px")
+                    img(src="images/index/calendar.png" alt="Calendar").circle__img
+                .circle(style="position: absolute; left: 320px; top: 25px; width: 84px; height: 84px;")
+                    img(src="images/index/dr.png" alt="happy birthday").circle__img
+                .circle(style="position: absolute; left: 320px; top: 425px; width: 101px; height: 101px;")
+                    img(src="images/index/skrepka.png" alt="paper clip").circle__img
+                .circle(style="position: absolute; top: 450px; width: 109px; height: 109px;")
+                    img(src="images/index/portfolio.png" alt="portfolio").circle__img
+        section.about-us#about
+            .about-us__text
+                h3.text__logo.animate__animated.animate__fadeInLeft Кто мы?
+                p.text__descr.animate__animated.animate__fadeInLeft Мы - молодой магазин по продаже картин и акксессуаров. Мы постоянно пополняем наш ассортимент новыми товарами, наша коллекция обновляется несколько раз в год. На нашем сайте одни из самых низких цен на рынке при более высоком качестве.
+                img(src="images/index/arrow.svg" width="170" height="170").text__arrow.animate__animated.animate__fadeInUp
+            img(src="images/index/chel.svg" width="800" height="800").chel.animate__animated.animate__fadeInRight
+        section.pay#pay
+            img(src="images/index/money.svg" width="800" height="800").chel.animate__animated.animate__fadeInLeft
+            .pay__text
+                h3.text__logo.tlr.animate__animated.animate__fadeInRight Варианты оплаты:
+                ul.text__list
+                    li.pay-list__item.animate__animated.animate__fadeInRight Онлайн - вы оплачиваете картой на нашем сайте, после чего мы отправляем вам товар.
+                    li.pay-list__item.animate__animated.animate__fadeInRight Наложеный платёж - вы получаете товар на почте и оплачваете его.
+                img(src="images/index/arrow2.svg" width="170" height="170").pay-text__arrow.animate__animated.animate__fadeInUp
+        section.about-us#shipping
+            .about-us__text
+                h3.text__logo.animate__animated.animate__fadeInLeft Доставка
+                p.text__descr.animate__animated.animate__fadeInLeft Мы отправляем доставки через Новую Почту. Во время заказа вы можете выбрать отделение для получения либо адрес доставки на дом. После получения вы сразу можете оставить отзыв о сервисе.
+                img(src="images/index/arrow.svg" width="170" height="170").text__arrow.animate__animated.animate__fadeInUp
+            img(src="images/index/surp.svg" width="800" height="800").chel.animate__animated.animate__fadeInRight
+        footer.footer#footer
+            .footer__item
+                h2.footer__head Dear Painter
+                .item__socs
+                    a(href="https://instagram.com")
+                        img(src="images/index/inst.png" rel="nofollow").socs__item
+                    a(href="https://facebook.com")
+                        img(src="images/index/fb.png" rel="nofollow").socs__item
+            .footer__item.itemses
+                h3.item__head Магазин
+                ul.footer-item__list
+                    a(href="/catalog")
+                        li.footer-list__item Картины
+                    a(href="/accessories")
+                        li.footer-list__item Аксессуары
+            .footer__item.nmb
+                h3.item__head.phone
+                    a(href="tel: 380679201536" rel="nofollow").phone__link 38 067 920 15 36
+        .toup#toup
+            img(src="images/index/toup.svg" width="50" height="50").toup__arrow
+        script(src="/javascripts/metrika.js")
+        script(src="/javascripts/homePage.js")
+        script(src="/javascripts/header.js")
+        script(src="/javascripts/toup.js")

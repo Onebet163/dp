@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*, *:after, *:before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Montserrat, sans-serif;
+}
+
+body {
+    background-color: #14171C;
+    overflow-x: hidden;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header {
+    padding-top: 70px;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+
+.header__menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu__list {
+    display: flex;
+}
+
+.list__item {
+    padding: 0 50px;
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 100%;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.item__link {
+    color: #FFFFFD;
+}
+
+.list__item:hover {
+    transform: scale(1.2);
+}
+
+.menu__logo {
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0.1em;
+    color: #FFFFFD;
+}
+
+.main {
+    padding: 0 150px;
+    margin-bottom: 150px;
+}
+
+.main__head {
+    font-family: Montserrat, sans-serif;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 100%;
+    color: #FFFFFD;
+    padding: 50px 0;
+}
+
+
+.main__content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sidebar {
+    padding: 10px 50px 20px 20px;
+    background: #353942;
+    border-radius: 10px;
+    max-height: 500px;
+}
+
+.sidebar__name {
+    padding: 10px 0;
+    color: #E1C15A;
+    font-family: Montserrat, sans-serif;
+    font-size: 24px;
+}
+
+.item__name {
+    font-family: Montserrat, sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    color: #FFFFFD;
+}
+
+.item__pos {
+    display: block;
+    padding-top: 10px;
+    color: #E1C15A;
+    font-family: Montserrat, sans-serif;
+    font-weight: 500;
+}
+
+.pos__select {
+    margin-right: 10px;
+    margin-left: 20px;
+}
+
+.item__pos, .pos__select, .pos__label {
+    cursor: pointer;
+}
+
+.products {
+    width: 100vw;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+
+.products__item {
+    background: #353942;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    margin-left: 35px;
+    margin-right: 35px;
+    padding: 15px 0;
+}
+
+.item__img {
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
+.item__title, .item__first, .item__second {
+    display: block;
+    padding: 5px 15px;
+    font-family: Montserrat, sans-serif;
+}
+
+.item__first, .item__second {
+    display: flex;
+    justify-content: space-between;
+}
+
+.item__title {
+    padding-top: 15px;
+    color: #E1C15A;
+    font-weight: 500;
+    width: 250px;
+    font-size: 18px;
+}
+
+.first__price, .first__stock {
+    color: #FFFFFD;
+    font-weight: 500;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 100px;
+}
+
+.second__number {
+    width: 50px;
+    font-size: 24px;
+    border-radius: 5px;
+    border: 0;
+    text-align: center;
+    font-family: Montserrat, sans-serif;
+}
+
+.second__buy {
+    padding: 5px 25px;
+    margin-left: 25px;
+    color: #FFFFFD;background: linear-gradient(90deg, #5DA6FB 0%, #7E3AF1 99.99%, rgba(196, 196, 196, 0) 100%);
+    border-radius: 5px;
+    border: 0;
+    font-size: 24px;
+    font-family: Montserrat, sans-serif;
+}
+
+
+.footer__head {
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0.1em;
+    color: #FFFFFD;
+}
+
+.item__socs {
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.item__head {
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 100%;
+    color: #E1C15A;
+}
+
+.footer-item__list {
+    padding: 10px 0;
+}
+
+.footer-list__item {
+    font-family: Montserrat, sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 100%;
+    color: #FFFFFF;
+    padding: 3px 0;
+}
+
+.socs__item {
+    transition: 0.3s;
+}
+
+.socs__item:hover{
+    transform: scale(1.2);
+}
+
+.phone {
+    width: 310px;
+    white-space: nowrap;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.phone__link {
+    color: #E1C15A;
+}
+
+.filter__submit {
+    padding: 5px 45px;
+    color: #FFFFFD;background: linear-gradient(90deg, #5DA6FB 0%, #7E3AF1 99.99%, rgba(196, 196, 196, 0) 100%);
+    border-radius: 5px;
+    border: 0;
+    font-size: 24px;
+    font-family: Montserrat, sans-serif;
+    display: block;
+    width: 250px;
+    margin: 125px auto 0;
+}
+
+.range {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#hw {
+    display: block;
+}
+
+.burger__item {
+    width: 50px;
+    height: 8px;
+    background-color: #fff;
+}
+
+.biup {
+    margin-bottom: 12px;
+}
+
+.bidn {
+    margin-top: 12px;
+}
+
+.burger {
+    display: none;
+}
+
+.mob-menu {
+    display: none;
+}
+
+.mob-menu--active {
+    display: block;
+}
+
+.mob-menu__list {
+    margin-top: 50px;
+}
+
+.mob-menu-list__item {
+    width: 100vw;
+    text-align: center;
+    margin: 10px 0;
+    font-family: Montserrat, sans-serif;
+    font-size: 24px;
+}
+
+.toup {
+    box-shadow: -1px 0 24px 0 #E1C15A;
+    width: 75px;
+    height: 75px;
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    background-color: #E1C15A;
+}
+
+.toup__arrow {
+    transform: rotate(-90deg);
+}
+
+@media screen and (max-width: 1650px) {
+    .header {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+
+    .main {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+}
+
+@media screen and (max-width: 1450px) {
+    .header {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+
+    .main {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+    .menu__list {
+        display: none;
+    }
+    
+    .burger {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .main__content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .products {
+        justify-content: space-around;
+        margin-top: 25px;
+    }
+
+    .products__item {
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+@media screen and (max-width: 950px) {
+    .itemses {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .nmb {
+        display: none;
+    }
+}

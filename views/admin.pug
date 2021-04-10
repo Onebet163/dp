@@ -1,0 +1,58 @@
+html
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0")
+        meta(http-equiv="X-UA-Compatible" content="ie=edge")
+        title Dear Painter | Картины по номерам | Админ-панель
+        link(rel="shortcut icon" href="/images/favicon.jpg" type="image/jpeg")
+        link(rel="stylesheet" href="stylesheets/admin.css")
+        link(rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css")
+    body
+        header.header#main
+            nav.header__menu
+                a(href="/").menu__logo.animate__animated.animate__fadeInLeft Dear Painter
+                ul.menu__list.animate__animated.animate__fadeInRight
+                    li.list__item
+                        a(href="/catalog").item__link Каталог
+                    li.list__item
+                        a(href="#").item__link#toabout О нас
+                    li.list__item
+                        a(href="/lk").item__link= data.username
+                .burger#brg
+                    .burger__item.biup
+                    .burger__item.bicn
+                    .burger__item.bidn
+        .mob-menu#mob
+            ul.mob-menu__list
+                li.mob-menu-list__item
+                    a(href="/catalog").item__link Каталог
+                li.mob-menu-list__item
+                    a(href="/#about").item__link О нас
+                li.mob-menu-list__item
+                    a(href=data.link).item__link= data.username
+        form(action="/AddPictureController" method="POST" style="margin-top: 100px").form.animate__animated.animate__fadeInUp
+            h1.form__head Добавить картину
+            input(type="text" name="name" placeholder="Название картины" required).form__input
+            input(type="number" name="price" placeholder="Цена картины" required).form__input
+            input(type="text" name="stock" placeholder="В наличии?" required).form__input
+            input(type="text" name="image" placeholder="Адрес картины" required).form__input
+            input(type="text" name="intStock" placeholder="Кол-во картин" required).form__input
+            input(type="text" name="type" placeholder="Тип картины" required).form__input
+            input(type="text" name="sizesX" placeholder="Ширина картины" required).form__input
+            input(type="text" name="sizesY" placeholder="Высота картины" required).form__input
+            textarea(name="descr" placeholder="Описание картины" required).form__input
+            input(type="submit" value="Создать").form__submit
+        form(action="/DeletePictureController" method="POST").form.animate__animated.animate__fadeInUp
+            h1.form__head Удалить картину
+            input(type="text" name="id" placeholder="ID Картины" required).form__input
+            input(type="submit" value="Удалить").form__submit
+        form(action="/ChangeShipStatus" method="POST").form.animate__animated.animate__fadeInUp
+            h1.form__head Поменять статус заказа
+            input(type="text" name="id" placeholder="ID Заказа" required).form__input
+            input(type="text" name="status" placeholder="Новый статус заказа" required).form__input
+            input(type="submit" value="Изменить").form__submit
+        form(action="/item" method="GET").form.animate__animated.animate__fadeInUp
+            h1.form__head Просмотреть картину
+            input(type="text" name="n" placeholder="ID Картины" required).form__input
+            input(type="submit" value="Посмотреть").form__submit
+        script(src="javascripts/header.js")

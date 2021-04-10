@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>http://dearpainter.com.ua/</loc>
+        <lastmod>2021-03-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.1</priority>
+    </url>
+    <url>
+        <loc>http://dearpainter.com.ua/catalog</loc>
+        <lastmod>2021-03-03</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.2</priority>
+    </url>
+    <url>
+        <loc>http://dearpainter.com.ua/login</loc>
+        <lastmod>2021-03-06</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.4</priority>
+    </url>
+    <url>
+        <loc>http://dearpainter.com.ua/register</loc>
+        <lastmod>2021-03-06</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.4</priority>
+    </url>
+    <url>
+        <loc>http://dearpainter.com.ua/lk</loc>
+        <lastmod>2021-03-06</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.3</priority>
+    </url>
+</urlset>

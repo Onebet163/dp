@@ -1,0 +1,106 @@
+html
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0")
+        meta(http-equiv="X-UA-Compatible" content="ie=edge")
+        meta(name="keywords" content="картины по номерам, картины по номерам купить, картины по номерам на холсте, dearpainter, dear painter, дир пейнтер, деар пейнтер, каталог картин, картина по номерам дешево")
+        meta(name="description" content="Dear Painter - молодой магазин продажи картин по номерам в Украине")
+        title Dear Painter | Картины по номерам | Каталог
+        link(rel="shortcut icon" href="/images/favicon.jpg" type="image/jpeg")
+        link(rel="stylesheet" href="stylesheets/catalog.css")
+        link(rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css")
+    body
+        header.header#main
+            nav.header__menu
+                a(href="/").menu__logo.animate__animated.animate__fadeInLeft Dear Painter
+                ul.menu__list.animate__animated.animate__fadeInRight
+                    li.list__item
+                        a(href="/catalog").item__link Каталог
+                    li.list__item
+                        a(href="/#about").item__link О нас
+                    li.list__item
+                        a(href=data.link).item__link= data.username
+                    li.list__item#cart
+                        a(href="#").item__link Корзина
+                .burger#brg
+                    .burger__item.biup
+                    .burger__item.bicn
+                    .burger__item.bidn
+        .mob-menu#mob
+            ul.mob-menu__list
+                li.mob-menu-list__item
+                    a(href="/catalog").item__link Каталог
+                li.mob-menu-list__item
+                    a(href="/#about").item__link О нас
+                li.mob-menu-list__item
+                    a(href=data.link).item__link= data.username
+                li.mob-menu-list__item#cart2
+                    a(href="#").item__link Корзина
+        main.main
+            h1.main__head Каталог
+            .main__content
+                aside.sidebar
+                    h2.sidebar__name Фильтры
+                    ul.sidebar__list
+                        li.sidebar-list__item
+                            form(action="/catalog")
+                                span.item__name Цена до
+                                .item__pos От 0 до 490
+                                    span#hw Сейчас: 490
+                                    input(type="range" min="0" max="490" name="priceMax" step="1" value="490" oninput="newRange()").range#range
+                                span.item__name Тип
+                                .item__pos
+                                    input(type="radio" name="type" value="classic" id="1").pos__select
+                                    label(for="1").pos__label Классик
+                                .item__pos
+                                    input(type="radio" name="type" value="premium" id="2").pos__select
+                                    label(for="2").pos__label Премиум
+                                .item__pos
+                                    input(type="radio" name="type" value="mozaika" id="4").pos__select
+                                    label(for="4").pos__label Алмазная мозайка
+                                .item__pos
+                                    input(type="radio" name="type" value="merch" id="3").pos__select
+                                    label(for="3").pos__label Мерч
+                                .item__pos
+                                    input(type="radio" name="type" value="accessories" id="5").pos__select
+                                    label(for="5").pos__label Аксессуары
+                                input(type="submit" value="Фильтр").filter__submit
+                .products
+                    each item in products
+                        div.products__item(id=item.id)
+                            a(href="/item?n=" + item.id)
+                                img(src="/storage/" + item.image width="210" height="210").item__img
+                                p.item__title= item.name
+                                .item__first
+                                    span.first__price= item.price + " ₴"
+                                    span.first__stock= item.stock
+                            form.item__second
+                                input(type="number" min="1" value="1" id="n" + item.id).second__number
+                                input(type="submit" value="Купить" id="" + item.id).second__buy
+        footer.footer#footer
+            .footer__item
+                h2.footer__head Dear Painter
+                .item__socs
+                    a(href="https://instagram.com")
+                        img(src="images/index/inst.png" rel="nofollow").socs__item
+                    a(href="https://facebook.com")
+                        img(src="images/index/fb.png" rel="nofollow").socs__item
+            .footer__item.itemses
+                h3.item__head Магазин
+                ul.footer-item__list
+                    a(href="/catalog")
+                        li.footer-list__item Картины
+                    a(href="/accessories")
+                        li.footer-list__item Аксессуары
+            .footer__item.nmb
+                h3.item__head.phone
+                    a(href="tel: 380679201536" rel="nofollow").phone__link 38 067 920 15 364
+        .toup#toup
+            img(src="images/index/toup.svg" width="50" height="50").toup__arrow
+        script(src="/javascripts/metrika.js")
+        script(src="/javascripts/catalog.js")
+        script(src="/javascripts/catalogRange.js")
+        script(src="/javascripts/toCart.js")
+        script(src="/javascripts/header.js")
+        script(src="/javascripts/toup.js")
+        script(src="https://unpkg.com/sweetalert/dist/sweetalert.min.js")

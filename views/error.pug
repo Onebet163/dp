@@ -1,0 +1,16 @@
+html
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0")
+        meta(http-equiv="X-UA-Compatible" content="ie=edge")
+        title= "Dear Painter | Картины по номерам | " + data.status + " " + data.string
+        link(rel="shortcut icon" href="/images/favicon.jpg" type="image/jpeg")
+        link(rel="stylesheet" href="stylesheets/error.css")
+        link(rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css")
+    body
+        .back
+            a(href="/")
+                img(src="images/error/arrow.svg" width="100" height="50").back__img
+        .error
+            h1.code.animate__animated.animate__fadeInDown= data.status + " | " + data.string
+            h2.how.animate__animated.animate__fadeInUp= data.sub
